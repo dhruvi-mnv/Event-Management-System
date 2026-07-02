@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Ticket</title>
+    <link rel="stylesheet" th:href="@{/css/mycss.css}">
+</head>
+<body class="body-add-ticket">
+	<div class="form-container">
+		<h1>Add Your Ticket</h1>
+		<form th:action="@{/addTicket}" method="post" th:object="${ticket}">
+    		<label for="name">Name:</label>
+    		<input type="text" th:field="*{name}" required><br><br>
+
+    		<br><label for="price">Price:</label>
+    		<select th:field="*{price}">
+        		<option th:each="p : *{prices}" th:text="${p}" th:value="${p}">
+    		</select><br><br>
+
+		    <br><label for="numberOfTickets">Number of Tickets:</label>
+    		<select th:field="*{numberOfTickets}">
+        		<option th:each="n : *{numoftickets}" th:text="${n}" th:value="${n}">
+    		</select><br><br>
+
+		    <br><label for="email">Email:</label>
+    		<input type="email" th:field="*{email}" required><br><br>
+
+    		<br><label for="eventDate">Event Date:</label>
+    		<select th:field="*{eventDate}">
+        		<option th:each="d : *{dates}" th:text="${d}" th:value="${d}">
+    		</select><br><br>
+
+		    <br><label for="mealPreference">Meal Preference:</label>
+    		<select th:field="*{mealPreference}">
+        		<option th:each="m : *{meals}" th:text="${m}" th:value="${m}">
+    		</select><br><br>
+
+    		<br><button type="submit"  value="Add">Add Ticket</button><br><br>
+		</form>
+
+			<a href="/">Home</a><br><br>
+			<a href="/view">View Tickets</a>
+	</div>
+</body>
+</html>
