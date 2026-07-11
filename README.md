@@ -54,10 +54,17 @@ src/
 
 ## Screenshots
 
-- Home Page (add images/home.png)
-- Booking Form (add images/booking-form.png)
-- Form-filled (add images/form-filled.png)
-- View Tickets (if applicable)
+### Home Page
+![Home Page](images/home.png)
+
+### Booking Form
+![Booking Form](images/booking-form.png)
+
+### Form-filled
+![Form-filled](images/form-filled.png)
+
+### View Tickets
+![View Tickets](images/view-tickets.png)
 
 ## Installation
 
